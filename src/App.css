@@ -1,0 +1,61 @@
+body {
+  background-color: #f5f5f5;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  width: 80%;
+  margin: 40px auto;
+}
+
+.card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 2px solid #999;
+  border-radius: 15px;
+  padding: 20px;
+  margin-bottom: 20px;
+  background-color: #eee;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.left i {
+  font-size: 30px;
+}
+
+.info h2 {
+  margin: 0;
+}
+
+.info span {
+  color: gray;
+  font-size: 18px;
+  margin-left: 10px;
+}
+
+.tempo {
+  font-size: 20px;
+  color: gray;
+}
+
+.info-icon {
+  margin-left: 10px;
+  color: gray;
+}
+.sucesso {
+  color: green;
+}
+
+.falha {
+  color: red;
+}
+
+.nao-executado {
+  color: gray;
+}
